@@ -9,7 +9,7 @@ Administradora de Empresas y Tecnóloga en Sistemas, en transición profesional 
 
 ### 1. Urban Scooter - Pruebas Funcionales
 
-[Ver repositorio](https://github.com/cristinaquinteroh/qa-project-Urban-Routes-es)
+[Ver repositorio](https://github.com/cristinaquinteroh/urban_scooter)
 
 Validar que el flujo de pedido funcione de punta a punta: que una persona pueda hacer un pedido con datos correctos, seguir su estado (en el almacén, en camino, entregado y en alquiler), cancelarlo, y que el back-end y la app del repartidor reflejen esos cambios.
 
