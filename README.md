@@ -13,7 +13,7 @@ Administradora de Empresas y Tecnóloga en Sistemas, en transición profesional 
 
 Validar que el flujo de pedido funcione de punta a punta: que una persona pueda hacer un pedido con datos correctos, seguir su estado (en el almacén, en camino, entregado y en alquiler), cancelarlo, y que el back-end y la app del repartidor reflejen esos cambios.
 
-**Herramientas:** Postman, Cygwin, Requests, JSON.
+**Herramientas:** Postman, Jira, Chrome DevTools, Android Studio (emulador con Android 9.0), Google Sheets, PostgreSQL (psql desde Cygwin con ssh) y Figma (consulta de diseños).
 
 ### 2. Urban Routes — Pruebas de API
 
