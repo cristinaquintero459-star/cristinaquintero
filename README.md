@@ -7,7 +7,15 @@ Administradora de Empresas y Tecnóloga en Sistemas, en transición profesional 
 
 ## 🚀 Proyectos destacados
 
-### 1. Urban Routes — Pruebas de API
+### 1. Urban Scooter - Pruebas Funcionales
+
+[Ver repositorio](https://github.com/cristinaquinteroh/qa-project-Urban-Routes-es)
+
+Validar que el flujo de pedido funcione de punta a punta: que una persona pueda hacer un pedido con datos correctos, seguir su estado (en el almacén, en camino, entregado y en alquiler), cancelarlo, y que el back-end y la app del repartidor reflejen esos cambios.
+
+**Herramientas:** Postman, Cygwin, Requests, JSON.
+
+### 2. Urban Routes — Pruebas de API
 
 [Ver repositorio](https://github.com/cristinaquinteroh/api_stand_tests/tree/master)
 
@@ -15,7 +23,7 @@ Diseño y ejecución de pruebas para validar endpoints, parámetros de entrada, 
 
 **Herramientas:** Postman, Python, Pytest, Requests, JSON.
 
-### 2. Urban Grocers — Pruebas de aplicación
+### 3. Urban Grocers — Pruebas de aplicación
 
 [Ver repositorio](https://github.com/cristinaquinteroh/qa-project-Urban-Grocers-app-es)
 
@@ -23,7 +31,7 @@ Pruebas de validación de la creación de kits de productos y del comportamiento
 
 **Herramientas:** Python, Pytest, Requests.
 
-### 3. Urban Routes — Pruebas de aplicación web
+### 4. Urban Routes — Pruebas de aplicación web
 
 [Ver repositorio](https://github.com/cristinaquinteroh/qa-project-Urban-Routes-es)
 
