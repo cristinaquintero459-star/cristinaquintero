@@ -3,7 +3,8 @@
 
 ### QA Engineer | Pruebas manuales, móviles y de API | Postman, Jira | Python, Pytest
 
-Administradora de Empresas y Tecnóloga en Sistemas, en transición profesional hacia QA (Quality Assurance), con experiencia previa en empresas de soluciones tecnológicas, infraestructura TI, software y servicios en la nube. Cuento con formación práctica en análisis de requerimientos, diseño y ejecución de pruebas funcionales web, móviles y de API, y documentación de defectos. Me caracterizo por mi pensamiento analítico, atención al detalle, organización y compromiso con la calidad del software.
+Administradora de Empresas y Tecnóloga en Sistemas, con trayectoria en empresas de soluciones tecnológicas, infraestructura TI, software y servicios en la nube, además de 14 años dirigiendo y administrando un negocio propio. Diseño y ejecuto pruebas de software funcionales, web, móviles y de API, aplicando técnicas de particiones de equivalencia y análisis de valores límite, con herramientas como Jira, Postman y Chrome DevTools. 
+Mi experiencia en la gestión de soluciones tecnológicas para clientes empresariales y en la operación de un negocio con procesos comerciales y digitales me permite evaluar el software desde la perspectiva técnica y del usuario, identificando fallas que pueden afectar los procesos y las necesidades reales del negocio.
 
 ## 🚀 Proyectos destacados
 
